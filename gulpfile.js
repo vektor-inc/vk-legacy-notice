@@ -10,7 +10,9 @@ gulp.task('dist', function (done) {
 		'./*.php',
 		'./*.txt',
 	  ], {
-		base: './'
+		base: './',
+		// false を外すと、gulp 5 がテキストとして読み直して .mo などのバイナリが壊れる
+		encoding: false
 	  }
 	)
 	files.pipe(gulp.dest("dist/vk-legacy-notice"));
