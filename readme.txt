@@ -17,6 +17,8 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 == Changelog ==
 
+* [ 開発環境 ] 開発・CI で使う Node.js を 2026年12月のセキュリティ修正版 24.24.0 に更新
+
 = 0.2.1 =
 * [ セキュリティ修正 ] vektor-inc/vk-admin を 0.3.3 から 0.8.3 にアップデート（外部から取得して管理画面に表示する内容の安全対策を追加）
 * [ 開発環境 ] 開発・CI の Node.js を 24.22.1 に統一
